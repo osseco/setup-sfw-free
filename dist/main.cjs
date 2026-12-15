@@ -67097,40 +67097,40 @@ function saveCacheV2(paths_1, key_1, options_1) {
 
 // sfw-free.json
 var sfw_free_default = {
-  version: "1.16.0",
-  publishedAt: "2026-11-01T14:28:39Z",
+  version: "1.16.1",
+  publishedAt: "2026-12-01T23:10:25Z",
   assets: {
     "darwin-arm64": {
       name: "sfw-free-macos-arm64",
-      sha256: "29df049df2ef705a8ce726c6c41fe73a6034f6b1cd0d87f3f15a780d074b6d83"
+      sha256: "13df606a3eb5ca277f4bd7edd59f68f030c401d305c35e7ebf4a49df9c46bd57"
     },
     "darwin-x64": {
       name: "sfw-free-macos-x86_64",
-      sha256: "b574931bc2b3c36a9bf07ac07b9c07894f8cd314efc91bc5e4fe1c371b56adca"
+      sha256: "e3de70acf897947c34003b6bad2cb99096251a6d2b2be3c5b705d542f73e8c21"
     },
     "linux-arm64": {
       name: "sfw-free-linux-arm64",
-      sha256: "474cdb684e42d33d4b697dedd7d90c159d71380be0e53c496f0e7097c3617a6c"
+      sha256: "2e49fcb3246093983bb3468abf392d74f6883de6c40658842d84f4ffc8d42a4e"
     },
     "linux-arm64-musl": {
       name: "sfw-free-musl-linux-arm64",
-      sha256: "97c9e9cb110097efd1d5b8d157f7160286cb7bda3242959eedf9e6a750269bb9"
+      sha256: "ccaef73f43d293ce8463a6722c370f92bf42439c16c00e6d1269fd7b2ef96262"
     },
     "linux-x64": {
       name: "sfw-free-linux-x86_64",
-      sha256: "1f24d2628aeb3995f1f2651509e37641c7c41d07749ac68594ecb5bb2dd44d8a"
+      sha256: "302353af088475ef0aa85afaffe67ef42bd564c437208c92c6a753bc3c4c901d"
     },
     "linux-x64-musl": {
       name: "sfw-free-musl-linux-x86_64",
-      sha256: "9936508a9d4889649abc12b51571c160bce919456aa2979e9054d74dae4365f1"
+      sha256: "a4301266801ee82f3f4b063d0fd736277623480370990a6484d7e9b63f3d9cb5"
     },
     "win32-arm64": {
       name: "sfw-free-windows-arm64.exe",
-      sha256: "1f30de261e48a92d94d28316a8b94111dba88decdd266a74d7dd93e54c2dba51"
+      sha256: "a36e568b68ca29d72cb4dc12938501a5464923159aa13256ed49fc55ac18e6cd"
     },
     "win32-x64": {
       name: "sfw-free-windows-x86_64.exe",
-      sha256: "fafcb65a0349ff21af4feeda170f669053efa68acb55e1b935f7ed1b2ac93ca7"
+      sha256: "7dae7d5deea08c9324c6be447cf5ee308aeb2029cbde264b1aaa6db27a592251"
     }
   }
 };
