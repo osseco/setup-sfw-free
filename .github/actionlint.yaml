@@ -6,3 +6,8 @@ paths:
       # not know the form.
       - 'is not following the format "owner/repo/path/to/workflow\.yml@ref"'
       - 'specifying action "\$/'
+  ".github/workflows/scorecard.yml":
+    ignore:
+      # Workflow-level `cache-mode` (September 2026) is newer than this
+      # actionlint release.
+      - 'unexpected key "cache-mode" for "workflow" section'
