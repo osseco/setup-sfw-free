@@ -1,5 +1,11 @@
 # setup-sfw-free
 
+[![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=osseco_setup-sfw-free&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=osseco_setup-sfw-free)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/osseco/setup-sfw-free/badge)](https://scorecard.dev/viewer/?uri=github.com/osseco/setup-sfw-free)
+[![Release](https://github.com/osseco/setup-sfw-free/actions/workflows/release.yml/badge.svg)](https://github.com/osseco/setup-sfw-free/actions/workflows/release.yml)
+[![Latest release](https://img.shields.io/github/v/release/osseco/setup-sfw-free)](https://github.com/osseco/setup-sfw-free/releases/latest)
+[![License](https://img.shields.io/badge/license-MIT-blue)](#license)
+
 A GitHub Action that installs [Socket Firewall Free](https://github.com/SocketDev/sfw-free) (`sfw`) and nothing else. Run your package manager through it (`sfw npm ci`, `sfw pnpm install`, `sfw pip install`, `sfw cargo fetch`) and it blocks malicious packages before they reach the runner.
 
 This version of the action installs sfw-free <!-- sfw-free-version -->1.16.0<!-- /sfw-free-version -->.
