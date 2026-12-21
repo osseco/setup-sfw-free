@@ -65,7 +65,9 @@ async function thirdPartyLicenses(metafile) {
       ].join('\n'),
     )
   }
-  sections.sort()
+  // Code-unit order, not localeCompare: the output must not depend on the
+  // locale or ICU version of the machine that builds it.
+  sections.sort((a, b) => (a < b ? -1 : a > b ? 1 : 0))
   const rule = `\n\n${'-'.repeat(78)}\n\n`
   return `Third-party software bundled in dist/main.cjs and dist/post.cjs.\nThis action itself is MIT licensed, see LICENSE.${rule}${sections.join(rule)}\n`
 }
