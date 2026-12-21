@@ -20,7 +20,9 @@ const release = (overrides = {}) => ({
 })
 
 test('accepts an immutable release 7 days old', () => {
-  checkRelease(release(), '1.16.0', new Date('2026-11-08T14:28:39Z'))
+  assert.doesNotThrow(() =>
+    checkRelease(release(), '1.16.0', new Date('2026-11-08T14:28:39Z')),
+  )
 })
 
 test('refuses a release younger than 7 days', () => {
